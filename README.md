@@ -2,6 +2,10 @@
 
 PHP- és MariaDB-alapú közösségi webalkalmazás önkéntes segítség kéréséhez és felajánlásához. A beadási példány tíz képes mintahirdetést tartalmaz.
 
+**[A teljes, futtatható projekt letöltése ZIP-ben](./Helping-Hands.zip?raw=true)**
+
+A tárolóban a fő PHP-fájlok és az adatbázis külön is átnézhetők. Az indításhoz töltsd le és csomagold ki a fenti csomagot.
+
 ## Indítás XAMPP alatt
 
 1. A letöltött projektet úgy csomagold ki az XAMPP `htdocs/ok` mappájába, hogy az `index.php` közvetlenül ebbe a mappába kerüljön.
